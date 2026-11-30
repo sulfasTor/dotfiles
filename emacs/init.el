@@ -869,7 +869,6 @@ command may be described by either:
   )
 
 (defun @-set-env-vars-hooks ()
-  (use-package load-env-vars)
   (add-hook 'projectile-mode-hook #'@-set-project-env)
   (add-hook 'projectile-after-switch-project-hook #'@-set-project-env)
   (add-hook 'comint-exec-hook #'@-set-project-env)
